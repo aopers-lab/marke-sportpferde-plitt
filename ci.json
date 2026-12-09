@@ -1,0 +1,43 @@
+{
+  "betrieb": "Sportpferde Andrea Plitt",
+  "zusatz": "Dressur • Ausbildung • Vermittlung",
+  "markengefuehl": "herzlich, ehrlich, hochwertig, für Reiterinnen und Familien, die ehrliche Beratung und das passende Pferd suchen",
+  "farben": {
+    "haupt":   {"hex": "#f8bebe", "rolle": "Flächen, zarte Hintergründe. Text darauf nur dunkel (11,5:1), nie weiß (1,6:1)."},
+    "akzent":  {"hex": "#d57979", "rolle": "Knöpfe und Hervorhebungsflächen, sparsam. Text darauf immer dunkel (#151414, 6,0:1). Nie als Textfarbe auf hellem Grund (2,8:1)."},
+    "hell":    {"hex": "#FBF4EF", "rolle": "Hintergründe"},
+    "dunkel":  {"hex": "#151414", "rolle": "Fließtext, dunkle Flächen"},
+    "neutral": {"hex": "#8c8988", "rolle": "Linien, Rahmen, kleine Nebentexte. Nicht für Fließtext (3,2:1 auf Hell)."},
+    "logo_gold": {"hex": "#D4A24C", "rolle": "nur im Logo und für feine Linien"}
+  },
+  "schriften": {
+    "ueberschrift": {"name": "Cormorant Garamond", "quelle": "Google Fonts", "gewichte": [500, 600], "ersatz": "Georgia"},
+    "text":         {"name": "Lato", "quelle": "Google Fonts", "gewichte": [400, 700], "ersatz": "Arial"}
+  },
+  "logos": {
+    "gestapelt_hell": "logo-gestapelt-hell.png",
+    "gestapelt_dunkel": "logo-gestapelt-dunkel.png",
+    "quer_hell": "logo-quer-hell.png",
+    "quer_dunkel": "logo-quer-dunkel.png",
+    "signet": "logo-signet.png"
+  },
+  "logos_hinweis": "Logos als PNG im Ordner CI, aus dem CI-PDF ausgeschnitten (09.12.2026). Vektor-Version (SVG) steht aus, siehe Logo-Briefing für Designer.",
+  "bildsprache": ["natürliches Licht", "Pferde in Ruhe und beim Probereiten", "echte Fotos vom Betrieb, keine Stockfotos", "Personen und fremde Pferde nur mit Erlaubnis"],
+  "ton": "du, herzlich, ehrlich, mit Humor, Emojis sparsam",
+  "woerter_nie": ["Verkauf / verkaufen (stattdessen: Vermittlung)", "Schnäppchen", "Händler", "Kaufzwang", "sonst ist er weg", "Partnervermittlung (Andrea 01.12.2026: zu kitschig)"],
+  "web": {
+    "hintergrund_standard": "#FBF4EF",
+    "text": "#151414",
+    "flaechen": "#f8bebe (Abschnitte, Karten) mit dunklem Text",
+    "knoepfe": {"fuellung": "#d57979", "schrift": "#151414", "schriftgewicht": 700},
+    "links": "#151414, unterstrichen",
+    "kontrast_regeln": [
+      "Weiße Schrift nur auf Dunkel (#151414), nie auf Rosé.",
+      "Ganze Abschnittshintergründe nicht in #d57979, stattdessen #FBF4EF oder #f8bebe.",
+      "Fließtext mindestens 16 px, Kontrast mindestens 4,5:1."
+    ],
+    "bilder": "Alt-Texte beschreiben, was zu sehen ist. Keine Texte in Bildern."
+  },
+  "stand": "2026-12-09",
+  "version": 3
+}

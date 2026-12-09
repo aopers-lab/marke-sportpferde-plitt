@@ -1,0 +1,12 @@
+{
+  "stand": "2026-12-09",
+  "hinweis": "gueltig_bis ist noch nicht festgelegt (null = unbefristet bis Andrea es ändert). Siehe OFFENE-FRAGEN.md.",
+  "ctas": [
+    {"id": "pferdesuche", "text": "Du suchst dein Pferd? Schreib mir, was du suchst.", "kanal": ["instagram", "facebook"], "ziel": "Direktnachricht", "gueltig_bis": null},
+    {"id": "lehrgang-anfragen", "text": "Ich komme auch zu euch: Schreib mir, wenn ihr einen Lehrgang plant.", "kanal": ["instagram", "facebook"], "ziel": "Direktnachricht", "gueltig_bis": null, "status": "Vorschlag, noch nicht freigegeben"},
+    {"id": "webseite", "text": "Mehr dazu auf www.sportpferde-andreaplitt.de", "kanal": ["alle"], "ziel": "Webseite", "gueltig_bis": null}
+  ],
+  "termine": [
+    {"id": "lehrgang-oberpoerlitz", "text": "Springtraining über Stangen am 23.01.2027 auf dem Reiterhof Oberpörlitz (Ilmenau). Anmeldung bei Annika.", "gueltig_bis": "2027-01-23"}
+  ]
+}
