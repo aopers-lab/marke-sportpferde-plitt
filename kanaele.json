@@ -2,20 +2,44 @@
   "stand": "2026-12-09",
   "domain": "www.sportpferde-andreaplitt.de",
   "schreibweise_domain": "immer www.sportpferde-andreaplitt.de",
-  "instagram": {"handle": "@sportpferdeandreaplitt"},
-  "facebook": {"seite": null, "hinweis": "noch nicht erfasst"},
+  "instagram": {
+    "handle": "@sportpferdeandreaplitt"
+  },
+  "facebook": {
+    "seite": "Sportpferde Andrea Plitt",
+    "adresse": null,
+    "hinweis": "Seitenname von Andrea 09.12.2026, Adresse noch nicht erfasst"
+  },
   "youtube": null,
-  "newsletter": null,
-  "google_eintrag": null,
-  "metricool": {"blogId": 8498381, "netzwerke_verbunden": false, "hinweis": "Instagram/Facebook in Metricool noch nicht verknüpft (Stand 01.12.2026)"},
-  "magnific": {"stimme_id": 229651, "charakter_id": null},
+  "newsletter": {
+    "geplant": true,
+    "zielgruppe": "Teilnehmer aus Lehrgängen, Käufer, Reitschüler",
+    "anbieter": null
+  },
+  "google_eintrag": {
+    "geplant": true,
+    "status": "noch nicht eingerichtet"
+  },
+  "metricool": {
+    "blogId": 8498381,
+    "netzwerke_verbunden": false,
+    "hinweis": "Instagram/Facebook in Metricool noch nicht verknüpft (Stand 01.12.2026)"
+  },
+  "magnific": {
+    "stimme_id": 229651,
+    "charakter_id": null
+  },
   "social_planung": {
     "drive_dashboard": "19O0FYD84REOygKGchBJHA_LCHqihD-fL",
     "drive_ci": "1XC50Fo1c-gefp_GFpTqkdqib-VYTOIt5",
     "drive_strategie": "1_gEeen3zVwU4J36Gno4_AyZzdrjl0yVY",
     "drive_material": "1adaVBL0GxX2QJvyPNpwsBcONefP3OMpQ",
     "drive_fotos_videos": "1lpB_VuATxlKLkwcfV6sSNj2wn4y2JvFm",
-    "eingang": null, "karussells": null, "veroeffentlicht": null, "archiv": null
+    "eingang": "1EBZX6wKrEfobCBaaqhifm3yWlb4hWS3B",
+    "karussells": "10Bf7S2_kzRB_qf6bfrttRT7_haUO7q2M",
+    "veroeffentlicht": "1I9L4Qv3GcfmDHOer6gqXEjzmu4LTuZ-B",
+    "archiv": "1Nl1W-MXDnTU1_skdlJ8oE1Nu83qMC4vl",
+    "ordner": "1Z08BEizaGGosv9-SJBx1BC-ifu9Wua8R"
   },
   "dateikuerzel": "SAP"
 }
