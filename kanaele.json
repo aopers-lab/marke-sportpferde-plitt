@@ -6,9 +6,9 @@
     "handle": "@sportpferdeandreaplitt"
   },
   "facebook": {
-    "seite": "Sportpferde Andrea Plitt",
-    "adresse": null,
-    "hinweis": "Seitenname von Andrea 09.12.2026, Adresse noch nicht erfasst"
+    "seite": null,
+    "profil": "Sportpferde Andrea Plitt (persönliches Profil, keine Seite)",
+    "hinweis": "09.12.2026: Betriebsseite wird angelegt, danach mit Instagram @sportpferdeandreaplitt verknüpfen und in Metricool verbinden. Alte Seite 'Dressurausbildungsstall Marcel Wolf' NICHT verbinden."
   },
   "youtube": null,
   "newsletter": {
@@ -21,9 +21,10 @@
     "status": "noch nicht eingerichtet"
   },
   "metricool": {
+    "konto": "PlittAndrea (eigenes Konto, 5-Marken-Plan)",
     "blogId": 8498381,
-    "netzwerke_verbunden": false,
-    "hinweis": "Instagram/Facebook in Metricool noch nicht verknüpft (Stand 01.12.2026)"
+    "hinweis": "Marke 8498381 hat noch falsches Instagram (plitt.andrea). Claude-Konnektor ist derzeit mit dem Reitverein-Login verbunden.",
+    "netzwerke_verbunden": false
   },
   "magnific": {
     "stimme_id": 229651,
