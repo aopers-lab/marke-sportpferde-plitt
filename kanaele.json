@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-09",
+  "stand": "2026-12-10",
   "domain": "www.sportpferde-andreaplitt.de",
   "schreibweise_domain": "immer www.sportpferde-andreaplitt.de",
   "instagram": {
@@ -12,7 +12,10 @@
     "profil": "Sportpferde Andrea Plitt (persönliches Profil)",
     "hinweis": "Alte Seite 'Dressurausbildungsstall Marcel Wolf' NICHT verbinden."
   },
-  "youtube": null,
+  "youtube": {
+    "kanal_id": "UCgvYy-DYvQ8ZDwoDU2MBSlQ",
+    "hinweis": "In Metricool-Marke 8498381 verbunden; Zuordnung zur Marke noch von Andrea zu bestätigen."
+  },
   "newsletter": {
     "geplant": true,
     "zielgruppe": "Teilnehmer aus Lehrgängen, Käufer, Reitschüler",
@@ -25,8 +28,20 @@
   "metricool": {
     "konto": "PlittAndrea (eigenes Konto, 5-Marken-Plan)",
     "blogId": 8498381,
-    "hinweis": "Marke 8498381 hat noch falsches Instagram (plitt.andrea). Claude-Konnektor ist derzeit mit dem Reitverein-Login verbunden.",
-    "netzwerke_verbunden": false
+    "markenname_metricool": "PlittAndrea",
+    "zeitzone": "Europe/Berlin",
+    "netzwerke_verbunden": {
+      "instagram": "sportpferdeandreaplitt",
+      "facebook": "1561425697048960 (Seite Sportpferde Andrea Plitt Möhnesee)",
+      "youtube": "UCgvYy-DYvQ8ZDwoDU2MBSlQ"
+    },
+    "zweite_marke": {
+      "blogId": 8717812,
+      "name": "Sportpferde Andrea Plitt Möhnesee",
+      "hinweis": "Nur dieselbe Facebook-Seite verbunden, kein Instagram. Nicht zum Planen nutzen (Dubletten-Gefahr)."
+    },
+    "konnektor": "Claude-Metricool-Konnektor seit 10.12.2026 mit PlittAndrea-Login verbunden.",
+    "hinweis": "Vereinsmarke (Reitverein, 8538080) liegt noch im Vereinskonto, nicht in diesem."
   },
   "magnific": {
     "stimme_id": 229651,
